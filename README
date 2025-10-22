@@ -1,0 +1,102 @@
+*******************************************************************************
+* HW 04: arith
+* CS 40 Fall 2025
+* README
+******************************************************************************/
+Authors:
+---------------
+Carter Ng-Yu: cngyu01
+Carlos Schober: cschob01
+
+
+Acknowledgments:
+---------------
+Thank you CS40 TAs for helping us debug the neon pixel bug!
+
+
+Identifies what has been correctly implemented and what has not:
+-----------------------------------------------------------------
+Everything has been correctly implemented.
+
+
+Architecture of your solutions:
+--------------------------------
+40image.c:
+        40image.c implements the main function that takes in user provided 
+        input and filters it to execute the provided command, calling either
+        compress40 or decompress40 from compress40.h.
+
+compress40.c:
+        compress40.c acts as the implementation of the PPM image compressor and
+        decompressor. This file take a compressed/decompressed image and 
+        outputs the opposite.
+        This file draws upon a2methods.h and pnm.h to store and modify ppms 
+        in unboxed, 2D arrays. This file also uses the bitpack.h interface
+        to store compressed pixels in a specific bit form.
+
+uarray2.c:
+        uarray2.c holds the implementation of a 2D-UArray
+
+uarray2.h:
+        uarray2.h holds the interface of a 2D, unboxed array used by a2plain.
+
+bitpack.c:
+        bitpack.c holds the implementation of a bitpack. Bitpack.h declares 
+        methods for interacting with int64_t and uint64_t.
+
+a2plain.c:
+        a2plain.c holds the methods to interact with a plain uarray2 as 
+        declared in uarray2.h. This is used by a2methods, which is used
+        by pnm.h to store both the uarray and methods.
+
+Total hours spent:
+------------------
+5 hours analyzing the problem
+30 hours solving the problem
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
